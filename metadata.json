@@ -1,0 +1,6 @@
+{
+  "name": "Krishna Salon",
+  "description": "Professional salon blending traditional Marathi aesthetics with modern styling by Gajanan Bhusare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
